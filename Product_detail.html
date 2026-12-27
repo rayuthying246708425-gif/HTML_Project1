@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Card Reveal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #f4f5f7;
+      padding: 20px;
+    }
+
+    /* Grid container for multiple products */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    /* Main Card Container */
+    .product-card {
+      position: relative;
+      height: 380px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+      background-color: #000;
+    }
+
+    /* Product Image */
+    .product-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease, filter 0.5s ease;
+    }
+
+    /* Hidden Overlay Details */
+    .product-details {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.9) 0%,
+        rgba(0, 0, 0, 0.6) 60%,
+        rgba(0, 0, 0, 0.2) 100%
+      );
+      color: #ffffff;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      
+      /* Hidden by default */
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    /* Reveal on Hover (Desktop) AND Focus/Click (Mobile & Accessibility) */
+    .product-card:hover .product-details,
+    .product-card:focus-within .product-details {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subtle zoom and dim on the image when active */
+    .product-card:hover .product-image,
+    .product-card:focus-within .product-image {
+      transform: scale(1.08);
+      filter: brightness(0.85);
+    }
+
+    /* Typography & Button Styling */
+    .product-category {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #a3a3a3;
+      margin-bottom: 6px;
+    }
+
+    .product-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .product-description {
+      font-size: 0.9rem;
+      line-height: 1.4;
+      color: #e5e5e5;
+      margin-bottom: 16px;
+    }
+
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding-top: 14px;
+    }
+
+    .product-price {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .buy-btn {
+      background-color: #ffffff;
+      color: #111111;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .buy-btn:hover {
+      background-color: #e2e2e2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product-grid">
+    
+    <!-- Product Card 1 (tabindex="0" allows click/tap focus without JavaScript) -->
+    <div class="product-card" tabindex="0">
+      <img 
+        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" 
+        alt="Wireless Headphones" 
+        class="product-image"
+      >
+      <div class="product-details">
+        <span class="product-category">Audio</span>
+        <h3 class="product-title">Studio Pro Headphones</h3>
+        <p class="product-description">
+          Active noise cancellation with 40-hour battery life and spatial audio support.
+        </p>
+        <div class="product-footer">
+          <span class="product-price">$249.00</span>
+          <button class="buy-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 2 -->
+    <div class="product-card" tabindex="0">
+      <img 
+        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" 
+        alt="Minimalist Watch" 
+        class="product-image"
+      >
+      <div class="product-details">
+        <span class="product-category">Accessories</span>
+        <h3 class="product-title">Chrono Minimal Watch</h3>
+        <p class="product-description">
+          Scratch-resistant sapphire glass with Japanese quartz movement and leather strap.
+        </p>
+        <div class="product-footer">
+          <span class="product-price">$180.00</span>
+          <button class="buy-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

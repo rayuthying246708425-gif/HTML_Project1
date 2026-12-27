@@ -1,0 +1,280 @@
+
+body{
+    padding-left: 50px;   
+}
+
+.box{
+    display: flex;
+    gap: 15px;
+    width: 800px;
+    
+}
+
+.three{
+    width: 300px;
+    height: 150px;
+    background-color: lemonchiffon;
+    border-radius: 15px;
+    padding-left: 15px;
+    padding-top: 15px;
+    opacity: 0.8;
+}
+
+i{
+    font-size: 25px;
+    color: green;
+}
+.red{
+    color: brown;
+}
+.text{
+    width: 790px;
+    /* margin-top: 5px; */
+    opacity: 0.8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ /* second section */
+
+.container{
+    display: flex;
+    gap: 15px;
+    width: 800px;
+ }
+.third-box{
+     width: 300px;
+    height: 200px;
+    background-color: grey;
+    border-radius: 15px;
+    padding-left: 15px;
+    padding-top: 15px;
+    opacity: 0.8;
+}
+.container h1{
+    color: blueviolet;
+}
+.container h3{
+    color: crimson;
+}
+.along-meter{
+    width: 900px;
+    height: 100px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    padding-left: 10px;
+    background-color: cadetblue;
+    margin-block: 10px;
+}
+.along-meter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.along-meter .left{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.left h3{
+    color: crimson;
+}
+.container-color{
+    display: flex;
+    gap: 15px;
+    
+}
+.box1{
+    border: 1px solid black;
+}
+.box1:hover{
+   
+    cursor: pointer;
+}
+.exp{
+    width: 80%;
+    background-color: burlywood;
+    border-radius: 10px;
+    padding: 15px 0 15px 15px;
+}
+.text-specail{
+    width: 80%;
+    
+    opacity: 0.8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tag-center{
+    background-color: blanchedalmond;
+    width: 80%;
+    border-radius: 15px;
+    padding-block: 5px ;
+    padding-left: 15px;
+    line-height: 40px;
+    font-size: 30px;
+}
+.using-tag{
+    background-color: rgba(46, 27, 27, 0.644);
+    color: white;
+    width: 80%;
+    padding-block: 5px ;
+    padding-left: 15px;
+    border-radius: 15px;
+    font-size: 30px;
+
+}
+.using-aligncenter{
+    background-color: rgba(46, 27, 27, 0.644);
+    color: white;
+    width: 80%;
+    padding-block: 5px ;
+    padding-left: 15px;
+    border-radius: 15px;
+    font-size: 30px;
+}
+
+.process-web{
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.web{
+    width: 200px;
+    height: 180px;
+    padding: 5px;
+    background-color: darkgray;
+    border-radius: 5px;
+    border: 1px solid gray;
+    opacity: 0.7;
+    
+}
+.flex{
+    display: flex;
+    justify-content: center;
+}
+.red{
+    color: crimson;
+}
+.detail-web{
+    width: 1000px;
+    background-color: burlywood;
+    margin-top: 15px;
+    padding-left: 5px;
+    border-radius: 10px;
+    padding: 5px;
+    opacity: 0.8;
+    h2{
+        padding-bottom: 20px;
+        padding-left: 10px;
+    }
+}
+.container-form{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    background-color: beige;
+    border-radius: 13px;
+    
+}
+.form{
+    line-height: 35px;
+}
+.form .input{
+    padding: 5px;
+    width: 100%;
+    border-radius: 10px;
+    list-style-type: none;
+    border: 2px solid goldenrod;
+    
+    
+}
+    /* section8 */
+.loading1{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid lightgreen;
+    border-right: 5px solid lightgreen;
+    animation: animate
+    1s linear infinite;
+}
+@keyframes animate{
+    to{
+        transform: rotate(360deg);
+    }
+}
+.loading2{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid blue;
+    border-right: 5px solid blue;
+    animation: animate
+    1s linear infinite;
+}
+@keyframes animate{
+    to{
+        transform: rotate(360deg);
+    }
+}
+.loading3{
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid  red;
+    border-right: 5px solid blue;
+    animation: animate
+    1s linear infinite;
+}
+@keyframes animate{
+    to{
+        transform: rotate(360deg);
+    }
+}
+.loading4{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid  red;
+    border-right: 5px solid red;
+    animation: animate
+    1s linear infinite;
+}
+@keyframes animate{
+    to{
+        transform: rotate(360deg);
+    }
+}
+.loading5{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid  black;
+    border-right: 5px solid black;
+    animation: animate
+    1s linear infinite;
+}
+@keyframes animate{
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.loading-group{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-evenly;
+}
+
